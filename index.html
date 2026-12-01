@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematics Solver</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5fb;
+            text-align: center;
+        }
+
+        header {
+            background: #123b70;
+            color: white;
+            padding: 35px;
+        }
+
+        nav {
+            background: #09294f;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin: 12px;
+            text-decoration: none;
+        }
+
+        section {
+            background: white;
+            margin: 25px auto;
+            padding: 25px;
+            max-width: 700px;
+            border-radius: 12px;
+        }
+
+        button {
+            background: #1769aa;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>∑ Mathematics Solver</h1>
+    <p>Learn Mathematics Easily!</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#lessons">Lessons</a>
+    <a href="#calculator">Calculator</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to Mathematics Solver!</h2>
+    <p>Learn, Practice and Improve Your Mathematics.</p>
+</section>
+
+<section id="lessons">
+    <h2>Grade 9 Mathematics</h2>
+    <p>Algebra | Geometry | Real Numbers</p>
+    <p>Learn mathematics step by step.</p>
+</section>
+
+<section id="calculator">
+    <h2>Simple Calculator</h2>
+    <input id="a" type="number" placeholder="First number">
+    <input id="b" type="number" placeholder="Second number">
+    <br><br>
+    <button onclick="solve()">Add Numbers</button>
+    <h3 id="answer">Answer:</h3>
+</section>
+
+<script>
+function solve() {
+    let a = Number(document.getElementById("a").value);
+    let b = Number(document.getElementById("b").value);
+
+    document.getElementById("answer").innerText =
+        "Answer: " + (a + b);
+}
+</script>
+
+</body>
+</html>
